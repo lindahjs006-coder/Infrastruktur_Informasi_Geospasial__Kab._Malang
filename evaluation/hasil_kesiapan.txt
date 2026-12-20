@@ -1,0 +1,9 @@
+Komponen        Skor   Maks   Capaian  Bobot   Nilai
+Kebijakan          3      6      50%     15     7.5
+Kelembagaan        3      6      50%     15     7.5
+Teknologi          8     10      80%     20    16.0
+SDM                8      8     100%     25    25.0
+Standar            8      8     100%     25    25.0
+
+Indeks kesiapan = 81.0 / 100
+Komponen dengan capaian terendah adalah prioritas perbaikan sebelum demo Minggu 16.

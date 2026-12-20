@@ -1,0 +1,7 @@
+# Salin menjadi .Renviron, kemudian isi sesuai instalasi sendiri.
+PGHOST=localhost
+PGPORT=5432
+PGDATABASE=geoportal_malang
+PGUSER=postgres
+PGPASSWORD=GANTI_PASSWORD_POSTGRES_ANDA
+GEOSERVER_URL=http://localhost:8080/geoserver

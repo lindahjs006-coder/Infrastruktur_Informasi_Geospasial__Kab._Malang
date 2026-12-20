@@ -1,0 +1,89 @@
+<featureType>
+  <id>FeatureTypeInfoImpl-2c663f4f:1a251182001:-7fe8</id>
+  <name>zona_per_jenis</name>
+  <nativeName>zona_per_jenis</nativeName>
+  <namespace>
+    <id>NamespaceInfoImpl-70a2576b:1a24031ceb9:-7fff</id>
+  </namespace>
+  <title>Zona Bahaya per Jenis Bencana</title>
+  <abstract>Zona bahaya InaRISK Kabupaten Malang yang difilter per jenis bencana (Banjir, Banjir Bandang, Tanah Longsor) lewat parameter viewparams=jenis:...</abstract>
+  <keywords>
+    <string>features</string>
+    <string>zona_per_jenis</string>
+  </keywords>
+  <nativeCRS class="projected">PROJCS[&quot;WGS 84 / UTM zone 49S&quot;, &#xd;
+  GEOGCS[&quot;WGS 84&quot;, &#xd;
+    DATUM[&quot;World Geodetic System 1984&quot;, &#xd;
+      SPHEROID[&quot;WGS 84&quot;, 6378137.0, 298.257223563, AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]], &#xd;
+      AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]], &#xd;
+    PRIMEM[&quot;Greenwich&quot;, 0.0, AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]], &#xd;
+    UNIT[&quot;degree&quot;, 0.017453292519943295], &#xd;
+    AXIS[&quot;Geodetic longitude&quot;, EAST], &#xd;
+    AXIS[&quot;Geodetic latitude&quot;, NORTH], &#xd;
+    AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]], &#xd;
+  PROJECTION[&quot;Transverse_Mercator&quot;, AUTHORITY[&quot;EPSG&quot;,&quot;9807&quot;]], &#xd;
+  PARAMETER[&quot;central_meridian&quot;, 111.0], &#xd;
+  PARAMETER[&quot;latitude_of_origin&quot;, 0.0], &#xd;
+  PARAMETER[&quot;scale_factor&quot;, 0.9996], &#xd;
+  PARAMETER[&quot;false_easting&quot;, 500000.0], &#xd;
+  PARAMETER[&quot;false_northing&quot;, 10000000.0], &#xd;
+  UNIT[&quot;m&quot;, 1.0], &#xd;
+  AXIS[&quot;Easting&quot;, EAST], &#xd;
+  AXIS[&quot;Northing&quot;, NORTH], &#xd;
+  AUTHORITY[&quot;EPSG&quot;,&quot;32749&quot;]]</nativeCRS>
+  <srs>EPSG:32749</srs>
+  <nativeBoundingBox>
+    <minx>642871.8299154022</minx>
+    <maxx>714602.2753849342</maxx>
+    <miny>9064061.724230418</miny>
+    <maxy>9141826.407152936</maxy>
+    <crs class="projected">EPSG:32749</crs>
+  </nativeBoundingBox>
+  <latLonBoundingBox>
+    <minx>112.29563878756767</minx>
+    <maxx>112.94930030154673</maxx>
+    <miny>-8.464955944156149</miny>
+    <maxy>-7.759238431247879</maxy>
+    <crs>EPSG:4326</crs>
+  </latLonBoundingBox>
+  <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+  <enabled>true</enabled>
+  <metadata>
+    <entry key="JDBC_VIRTUAL_TABLE">
+      <virtualTable>
+        <name>zona_per_jenis</name>
+        <sql>SELECT id, jenis_bahaya, kelas, skor, luas_ha, geom&#xd;
+FROM zona_bahaya&#xd;
+WHERE jenis_bahaya = &apos;%jenis%&apos;
+</sql>
+        <escapeSql>false</escapeSql>
+        <keyColumn>id</keyColumn>
+        <geometry>
+          <name>geom</name>
+          <type>Polygon</type>
+          <srid>32749</srid>
+        </geometry>
+        <parameter>
+          <name>jenis</name>
+          <defaultValue>Tanah Longsor</defaultValue>
+          <regexpValidator>^[A-Za-z ]+$</regexpValidator>
+        </parameter>
+      </virtualTable>
+    </entry>
+    <entry key="cachingEnabled">false</entry>
+  </metadata>
+  <store class="dataStore">
+    <id>DataStoreInfoImpl-2c663f4f:1a251182001:-8000</id>
+  </store>
+  <serviceConfiguration>false</serviceConfiguration>
+  <simpleConversionEnabled>false</simpleConversionEnabled>
+  <internationalTitle/>
+  <internationalAbstract/>
+  <maxFeatures>0</maxFeatures>
+  <numDecimals>0</numDecimals>
+  <padWithZeros>false</padWithZeros>
+  <forcedDecimal>false</forcedDecimal>
+  <overridingServiceSRS>false</overridingServiceSRS>
+  <skipNumberMatched>false</skipNumberMatched>
+  <circularArcPresent>false</circularArcPresent>
+</featureType>

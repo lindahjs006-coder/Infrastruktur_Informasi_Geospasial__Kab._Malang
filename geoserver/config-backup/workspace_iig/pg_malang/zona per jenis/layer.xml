@@ -1,0 +1,16 @@
+<layer>
+  <name>zona_per_jenis</name>
+  <id>LayerInfoImpl-2c663f4f:1a251182001:-7fe7</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-2c663f4f:1a251182001:-7ff4</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-2c663f4f:1a251182001:-7fe8</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-12-07 15:50:07.618 UTC</dateCreated>
+</layer>

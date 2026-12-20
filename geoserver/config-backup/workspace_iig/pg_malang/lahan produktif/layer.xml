@@ -1,0 +1,17 @@
+<layer>
+  <name>lahan_produktif</name>
+  <id>LayerInfoImpl-2c663f4f:1a251182001:-7ff8</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-2c663f4f:1a251182001:-7ff2</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-2c663f4f:1a251182001:-7ff9</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-12-07 15:28:48.913 UTC</dateCreated>
+  <dateModified>2026-12-07 15:43:15.977 UTC</dateModified>
+</layer>

@@ -1,0 +1,11 @@
+P01          SUS =  77.5   tugas berhasil = 5/5   waktu (detik) = 5.25, 4.5, 6.5, 7.25, 9.85
+P02          SUS =  75.0   tugas berhasil = 5/5   waktu (detik) = 3.55, 3.95, 4.41, 3.64, 4.61
+P03          SUS =  75.0   tugas berhasil = 5/5   waktu (detik) = 7.7, 5.63, 6.53, 7.5, 6.76
+
+Rata-rata SUS = 75.8 dari 3 penguji -> baik
+Acuan umum: 68 = rata-rata; >= 80,3 = sangat baik (Sauro & Lewis).
+Tugas 1: keberhasilan 3/3, median waktu 5 s
+Tugas 2: keberhasilan 3/3, median waktu 4 s
+Tugas 3: keberhasilan 3/3, median waktu 6 s
+Tugas 4: keberhasilan 3/3, median waktu 7 s
+Tugas 5: keberhasilan 3/3, median waktu 7 s

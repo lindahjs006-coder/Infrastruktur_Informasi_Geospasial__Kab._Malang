@@ -1,0 +1,17 @@
+<layer>
+  <name>zona_bahaya</name>
+  <id>LayerInfoImpl-2c663f4f:1a251182001:-7ffc</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-2c663f4f:1a251182001:-7ff4</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-2c663f4f:1a251182001:-7ffd</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-12-07 15:27:41.554 UTC</dateCreated>
+  <dateModified>2026-12-07 15:42:35.842 UTC</dateModified>
+</layer>

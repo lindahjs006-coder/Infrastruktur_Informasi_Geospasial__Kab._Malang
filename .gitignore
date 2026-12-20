@@ -1,0 +1,25 @@
+# Credential / environment files
+.Renviron
+**/.Renviron
+.env
+**/.env
+.pgpass
+**/.pgpass
+geoserver/config-backup/**/datastore.xml
+# R local sessions, package cache and user files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+# Temporary data, large optional raster and system files
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+data/raw/dem_malang_32749.tif
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log

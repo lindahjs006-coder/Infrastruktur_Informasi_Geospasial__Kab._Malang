@@ -1,0 +1,40 @@
+CREATE FUNCTION
+ no |             pemeriksaan              |      objek       |        nilai         | status 
+----+--------------------------------------+------------------+----------------------+--------
+  1 | Jumlah tabel spasial (min. 4)        | basis data       | 4                    | OK
+  2 | Primary key                          | kecamatan        | ada                  | OK
+  3 | Index GiST pada geom                 | kecamatan        | ada                  | OK
+  4 | SRID / tipe geometri                 | kecamatan        | 32749 / MULTIPOLYGON | OK
+  5 | Jumlah fitur                         | kecamatan        | 33                   | OK
+  6 | Geometri kosong / tidak valid        | kecamatan        | 0                    | OK
+  7 | Tercatat di dataset_metadata         | kecamatan        | ya                   | OK
+  2 | Primary key                          | lahan_produktif  | ada                  | OK
+  3 | Index GiST pada geom                 | lahan_produktif  | ada                  | OK
+  4 | SRID / tipe geometri                 | lahan_produktif  | 32749 / POLYGON      | OK
+  5 | Jumlah fitur                         | lahan_produktif  | 3907                 | OK
+  6 | Geometri kosong / tidak valid        | lahan_produktif  | 0                    | OK
+  7 | Tercatat di dataset_metadata         | lahan_produktif  | ya                   | OK
+  2 | Primary key                          | permukiman       | ada                  | OK
+  3 | Index GiST pada geom                 | permukiman       | ada                  | OK
+  4 | SRID / tipe geometri                 | permukiman       | 32749 / POLYGON      | OK
+  5 | Jumlah fitur                         | permukiman       | 4286                 | OK
+  6 | Geometri kosong / tidak valid        | permukiman       | 0                    | OK
+  7 | Tercatat di dataset_metadata         | permukiman       | ya                   | OK
+  2 | Primary key                          | zona_bahaya      | ada                  | OK
+  3 | Index GiST pada geom                 | zona_bahaya      | ada                  | OK
+  4 | SRID / tipe geometri                 | zona_bahaya      | 32749 / POLYGON      | OK
+  5 | Jumlah fitur                         | zona_bahaya      | 17425                | OK
+  6 | Geometri kosong / tidak valid        | zona_bahaya      | 0                    | OK
+  7 | Tercatat di dataset_metadata         | zona_bahaya      | ya                   | OK
+  8 | Elemen metadata wajib                | DS01             | lengkap              | OK
+  8 | Elemen metadata wajib                | DS02             | lengkap              | OK
+  8 | Elemen metadata wajib                | DS07             | lengkap              | OK
+  8 | Elemen metadata wajib                | DS08             | lengkap              | OK
+  8 | Elemen metadata wajib                | DS09             | lengkap              | OK
+  8 | Elemen metadata wajib                | DS10             | lengkap              | OK
+  9 | Dataset dengan endpoint WMS tercatat | dataset_metadata | 4                    | OK
+
+ status | jumlah 
+--------+--------
+ OK     |     32
+
